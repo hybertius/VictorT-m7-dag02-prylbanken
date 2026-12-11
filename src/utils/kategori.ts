@@ -3,15 +3,13 @@
 import type { Kategori } from "../types.ts";
 
 export const kategoriBeskrivning: Record<Kategori, string> = {
-  Verktyg: "",
-  Sport: "",
-  Fest: "",
-  Trädgård: "",
-  Teknik: "",
+  Verktyg: "Verktyg för att bygga, laga och skruva.",
+  Sport: "Utrustning för träning och motion.",
+  Fest: "Saker som gör firandet tydligare.",
+  Trädgård: "Redskap och hjälpmedel för trädgården.",
+  Teknik: "Elektronik och prylar med ström i.",
 };
 
-// UPPGIFT: returnera beskrivningen för kategorin
 export function beskrivKategori(kategori: Kategori): string {
-  void kategori;
-  return "";
+  return kategoriBeskrivning[kategori];
 }
